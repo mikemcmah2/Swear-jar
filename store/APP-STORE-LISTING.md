@@ -41,4 +41,14 @@ Cute animals and colors for each kid, a jar with a face that gets more shocked a
 Privacy: no ads, no tracking, no accounts. A shared jar is identified only by its random code.
 
 ## Review notes
-No account or sign-in is needed. On first launch a sheet offers "Start a new family jar" (creates a shared jar; needs internet) or joining one with a code — you can also close it and use the jar on one device. Then tap ⚙️ to add kids, tap "Oops! I swore" to add to the jar, and tap "Payday" to pay out some or all of the kids. Shared jars sync through our Supabase database and are identified only by a random jar code. The app contains no profanity; it tracks counts only.
+PURPOSE AND AUDIENCE: A family swear jar for parents and kids. When a parent slips up and swears, each kid who heard it earns the fine; parents pay out from the jar later (all at once, or only some kids / part of the amount). It replaces the cash jar on the counter and keeps a fair record.
+
+HOW TO USE: No account or sign-in is needed. On first launch a sheet offers "Start a new family jar" (creates a shared jar; needs internet) or joining one with a code. You can also close the sheet and use a jar on one device. Tap the gear to add kids, tap "Oops! I swore" to add to the jar, and tap "Payday" to pay out some or all of the kids. Undo is next to each slip-up.
+
+EXTERNAL SERVICES: Shared jars sync through our Supabase database (supabase.com). A jar is identified only by a random jar code and holds only what the parent types (nicknames, amounts, timestamps). No other services, SDKs, analytics, ads, authentication, payments or AI.
+
+REGIONAL DIFFERENCES: None. The app works the same in every region (amounts are shown in dollars).
+
+REGULATED / THIRD-PARTY MATERIAL: Not applicable. The app contains no profanity; it only counts slip-ups. Money is tracked, not moved: no payments happen in the app.
+
+IN-APP PURCHASES: None. One-time paid download.
