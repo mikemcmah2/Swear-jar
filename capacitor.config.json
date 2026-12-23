@@ -1,0 +1,15 @@
+{
+  "appId": "com.checkridesbymike.swearjar",
+  "appName": "Swear Jar",
+  "webDir": "www",
+  "backgroundColor": "#FFF4E0",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#FFF4E0",
+    "scrollEnabled": true,
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "StatusBar": { "style": "LIGHT", "overlaysWebView": true }
+  }
+}
